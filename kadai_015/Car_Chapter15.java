@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 package java_basic_kadai.kadai_015;
+=======
+package kadai_015;
+>>>>>>> ca816bc4efc45386ff2eedded5fd2ba4f0c4b9b9
 
 public class Car_Chapter15 {
 	private int gear = 1;
